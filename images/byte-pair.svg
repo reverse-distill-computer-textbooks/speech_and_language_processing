@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="235" viewBox="0 0 650 235" role="img" aria-labelledby="title desc">
+<title id="title">Apply a learned byte-pair rule</title>
+<desc id="desc">Four a bytes in one piece turn into two aa tokens under a single pair rule. Byte concatenation returns aaaa.</desc>
+<rect width="650" height="235" rx="18" fill="#f4f7fa"/>
+<g fill="#143450" font-family="system-ui,sans-serif" font-size="17">
+<text x="26" y="36" font-weight="bold" font-size="22">One rule, two disjoint merges</text>
+<text x="28" y="91">Input bytes</text><text x="28" y="179">Result tokens</text>
+<text x="429" y="136">Rule: a + a → aa</text>
+<text x="429" y="173">Joined bytes: aaaa</text>
+</g>
+<g fill="#d5ece8" stroke="#2a756b" stroke-width="2">
+<rect x="162" y="61" width="50" height="48" rx="6"/><rect x="220" y="61" width="50" height="48" rx="6"/>
+<rect x="278" y="61" width="50" height="48" rx="6"/><rect x="336" y="61" width="50" height="48" rx="6"/>
+<rect x="162" y="150" width="108" height="48" rx="6"/><rect x="278" y="150" width="108" height="48" rx="6"/>
+</g>
+<g fill="#174335" text-anchor="middle" font-family="monospace" font-size="22">
+<text x="187" y="92">a</text><text x="245" y="92">a</text><text x="303" y="92">a</text><text x="361" y="92">a</text>
+<text x="216" y="182">aa</text><text x="332" y="182">aa</text>
+</g>
+<path d="M216 116v25m-5-6 5 6 5-6M332 116v25m-5-6 5 6 5-6" fill="none" stroke="#2a756b" stroke-width="2"/>
+</svg>

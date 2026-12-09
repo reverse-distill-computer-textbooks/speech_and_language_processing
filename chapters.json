@@ -1,0 +1,207 @@
+[
+  {
+    "file": "chapters/start.md",
+    "title": "How to use this guide",
+    "part": "Start here"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Introduction",
+    "part": "I Large Language Models"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Words and Tokens",
+    "part": "I Large Language Models"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · N-gram Language Models",
+    "part": "I Large Language Models"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Logistic Regression",
+    "part": "I Large Language Models"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Embeddings",
+    "part": "I Large Language Models"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Neural Networks",
+    "part": "I Large Language Models"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Transformers and Pretraining",
+    "part": "I Large Language Models"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Post-training",
+    "part": "I Large Language Models"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Masked Language Models",
+    "part": "II Advanced LLM Topics and Tools"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Interpretability",
+    "part": "II Advanced LLM Topics and Tools"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Retrieval-based Models",
+    "part": "II Advanced LLM Topics and Tools"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Agents",
+    "part": "II Advanced LLM Topics and Tools"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Machine Translation",
+    "part": "II Advanced LLM Topics and Tools"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · RNNs and LSTMs",
+    "part": "II Advanced LLM Topics and Tools"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15 · Phonetics and Speech Feature Extraction",
+    "part": "II Advanced LLM Topics and Tools"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "16 · Automatic Speech Recognition",
+    "part": "II Advanced LLM Topics and Tools"
+  },
+  {
+    "file": "chapters/17.md",
+    "title": "17 · Text-to-Speech",
+    "part": "II Advanced LLM Topics and Tools"
+  },
+  {
+    "file": "chapters/18.md",
+    "title": "18 · Sequence Labeling for Parts of Speech and Named Entities",
+    "part": "III Annotating Linguistic Structure"
+  },
+  {
+    "file": "chapters/19.md",
+    "title": "19 · Context-Free Grammars and Constituency Parsing",
+    "part": "III Annotating Linguistic Structure"
+  },
+  {
+    "file": "chapters/20.md",
+    "title": "20 · Dependency Parsing",
+    "part": "III Annotating Linguistic Structure"
+  },
+  {
+    "file": "chapters/21.md",
+    "title": "21 · Information Extraction: Relations, Events, and Time",
+    "part": "III Annotating Linguistic Structure"
+  },
+  {
+    "file": "chapters/22.md",
+    "title": "22 · Semantic Role Labeling",
+    "part": "III Annotating Linguistic Structure"
+  },
+  {
+    "file": "chapters/23.md",
+    "title": "23 · Lexicons for Sentiment, Affect, and Connotation",
+    "part": "III Annotating Linguistic Structure"
+  },
+  {
+    "file": "chapters/24.md",
+    "title": "24 · Coreference Resolution and Entity Linking",
+    "part": "III Annotating Linguistic Structure"
+  },
+  {
+    "file": "chapters/25.md",
+    "title": "25 · Discourse Coherence",
+    "part": "III Annotating Linguistic Structure"
+  },
+  {
+    "file": "chapters/26.md",
+    "title": "26 · Conversation and its Structure",
+    "part": "III Annotating Linguistic Structure"
+  },
+  {
+    "file": "chapters/appendix-a.md",
+    "title": "A · Hidden Markov Models",
+    "part": "Web-only appendices"
+  },
+  {
+    "file": "chapters/appendix-b.md",
+    "title": "B · Naive Bayes, Text Classification, and Sentiment",
+    "part": "Web-only appendices"
+  },
+  {
+    "file": "chapters/appendix-c.md",
+    "title": "C · Kneser-Ney Smoothing",
+    "part": "Web-only appendices"
+  },
+  {
+    "file": "chapters/appendix-d.md",
+    "title": "D · Spelling Correction and the Noisy Channel",
+    "part": "Web-only appendices"
+  },
+  {
+    "file": "chapters/appendix-e.md",
+    "title": "E · Statistical Constituency Parsing",
+    "part": "Web-only appendices"
+  },
+  {
+    "file": "chapters/appendix-f.md",
+    "title": "F · Constituency Grammars",
+    "part": "Web-only appendices"
+  },
+  {
+    "file": "chapters/appendix-g.md",
+    "title": "G · Combinatory Categorial Grammar",
+    "part": "Web-only appendices"
+  },
+  {
+    "file": "chapters/appendix-h.md",
+    "title": "H · Logical Representations of Sentence Meaning",
+    "part": "Web-only appendices"
+  },
+  {
+    "file": "chapters/appendix-i.md",
+    "title": "I · Word Senses and WordNet",
+    "part": "Web-only appendices"
+  },
+  {
+    "file": "chapters/appendix-j.md",
+    "title": "J · Pointwise Mutual Information (PMI)",
+    "part": "Web-only appendices"
+  },
+  {
+    "file": "chapters/appendix-k.md",
+    "title": "K · Frame-Based Dialogue Systems",
+    "part": "Web-only appendices"
+  },
+  {
+    "file": "chapters/revision.md",
+    "title": "What changed in August 2026?",
+    "part": "Further study"
+  },
+  {
+    "file": "chapters/lab-bpe.md",
+    "title": "Lab: Train deterministic byte-pair merges",
+    "part": "Runnable labs"
+  },
+  {
+    "file": "chapters/lab-viterbi.md",
+    "title": "Lab: Decode a best tag path",
+    "part": "Runnable labs"
+  }
+]
